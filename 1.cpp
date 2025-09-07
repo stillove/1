@@ -12,6 +12,7 @@ int main() {
             }
             cout << sum << endl;
             if (n != 0) cout << endl;
+            //发士大夫
         }
     }
 }
